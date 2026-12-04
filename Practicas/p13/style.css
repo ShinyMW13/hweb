@@ -1,0 +1,190 @@
+/* =========================================================
+   ESTILOS GENERALES DEL MENÚ (PRÁCTICA 12)
+   ========================================================= */
+a {
+  text-decoration: none;
+}
+
+a:link {
+  color: #993399;
+}
+
+a:visited {
+  color: #937393;
+}
+
+a:hover, a:focus {
+  color: #C700F2;
+  background-color: #FFF;
+}
+
+a:active {
+  color: #FF00FF;
+  background-color: #FFF;
+}
+
+h1 {
+  font: bold 1.5em Georgia, serif;
+  color: #993399;
+  text-shadow: .1em .1em .2em gray;
+}
+
+h2 {
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: .5em;
+  text-align: center;
+  color: rgb(204, 102, 0);
+}
+
+dt {
+  font-weight: bold;
+}
+
+strong {
+  font-style: italic;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+#info p {
+  font-style: italic;
+}
+
+.price {
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+p.warning, sup {
+  font-size: small;
+}
+
+.label {
+  font-weight: bold;
+  font-variant: small-caps;
+  font-style: normal;
+}
+
+h2 + p {
+  text-align: center;
+  font-style: italic;
+}
+
+/* =========================================================
+   ESTILOS GENERALES DEL MENÚ (PRÁCTICA 12)
+   ========================================================= */
+a {
+  text-decoration: none;
+}
+
+/* Hipervínculos normales */
+a:link {
+  color: #993399;
+}
+
+/* Hipervínculos visitados */
+a:visited {
+  color: #937393;
+}
+
+/* Hipervínculos al pasar el cursor o recibir foco */
+a:hover, a:focus {
+  color: #C700F2;
+  background-color: #FFF;
+}
+
+/* Hipervínculos activos */
+a:active {
+  color: #FF00FF;
+  background-color: #FFF;
+}
+
+/* Título principal */
+h1 {
+  font: bold 1.5em Georgia, serif;
+  color: #993399;
+  text-shadow: .1em .1em .2em gray;
+}
+
+/* Subtítulos de sección */
+h2 {
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: .5em;
+  text-align: center;
+  color: rgb(204, 102, 0);
+}
+
+dt {
+  font-weight: bold;
+}
+
+strong {
+  font-style: italic;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+#info p {
+  font-style: italic;
+}
+
+.price {
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+p.warning, sup {
+  font-size: small;
+}
+
+.label {
+  font-weight: bold;
+  font-variant: small-caps;
+  font-style: normal;
+}
+
+h2 + p {
+  text-align: center;
+  font-style: italic;
+}
+
+/* =========================================================
+   PRÁCTICA 13: CONFIGURACIÓN DE IMÁGENES DE FONDO
+   ========================================================= */
+
+/* 1. Elemento BODY (Paso 14 - Shorthand completo)
+      Color de fondo HSL, ganso centrado sin repetir a 100px y posición fija */
+body {
+  font-family: Georgia, serif;
+  font-size: 100%;
+  line-height: 175%;
+  margin: 0 15% 0;
+
+  background: hsl(180, 57%, 83%) url(./images/blackgoose.png) no-repeat center 100px fixed;
+}
+
+/* 2. Elemento #HEADER (Pasos 15, 16 y 17 - Múltiples imágenes de fondo)
+      - Puntos púrpuras a la izquierda repetidos verticalmente
+      - Puntos púrpuras a la derecha repetidos verticalmente
+      - Silueta del ganso en la esquina inferior derecha (90% bottom)
+      - Fondo blanco con 50% de transparencia (rgba) */
+#header {
+  margin-top: 0;
+  padding: 3em 1em 2em 1em;
+  text-align: center;
+
+  background: 
+    url(./images/purpledot.gif) repeat-y left top,
+    url(./images/purpledot.gif) repeat-y right top,
+    url(./images/gooseshadow.png) no-repeat 90
+    }
